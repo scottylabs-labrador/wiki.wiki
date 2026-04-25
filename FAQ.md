@@ -13,9 +13,11 @@ There will also be an invitation link to Discord, but that is primarily used by 
 
 ## Hmm, what is Tech?
 
+It is another committee in ScottyLabs that maintains and contributes to existing projects. 
 
 ## Ohh, so should I join Tech or Labrador?
 
+Which one to join really depends on your interests and you should come to our recruitment events to learn more about each committee!
 
 ## Why are there so many wikis...?
 
