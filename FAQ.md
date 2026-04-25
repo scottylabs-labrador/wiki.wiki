@@ -6,6 +6,17 @@ You will also receive an email including the invitation links to Slack, our prim
 communication platform.
 Feel free to ask any questions you have in the #labrador channel!
 
+## You just mentioned Slack. Is that what we use for communication?
+
+Yep! Labrador uses Slack as our primary communication platform. 
+There will also be an invitation link to Discord, but that is primarily used by Tech.
+
+## Hmm, what is Tech?
+
+
+## Ohh, so should I join Tech or Labrador?
+
+
 ## Why are there so many wikis...?
 
 You might have seen another [ScottyLabs Wiki](https://github.com/ScottyLabs/wiki/wiki) already
