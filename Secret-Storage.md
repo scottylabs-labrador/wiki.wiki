@@ -1,4 +1,4 @@
-1. Visit https://bao.scottylabs.org/. 
+1. Navigate to https://bao.scottylabs.org/. 
 
 2. Click on "Sign in with OIDC Provider".
 
