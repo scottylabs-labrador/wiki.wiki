@@ -19,6 +19,10 @@ It is another committee in ScottyLabs that maintains and contributes to existing
 
 Which one to join really depends on your interests and you should come to our recruitment events to learn more about each committee!
 
+## Why is this Wiki on GitHub?
+
+Maybe it shouldn't... You should let us know!
+
 ## Why are there so many wikis...?
 
 You might have seen another [ScottyLabs Wiki](https://github.com/ScottyLabs/wiki/wiki) already
