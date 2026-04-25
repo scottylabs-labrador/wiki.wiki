@@ -1,4 +1,12 @@
-Why are there so many wikis...?
+## I am interested. How do I join?
+
+Labrador recruits at the start of every Fall and Spring semester, but you can join ScottyLabs on [TartanConnect](https://tartanconnect.cmu.edu/scottylabs/club_signup) **now**! It adds you to our mailing list, 
+so you will receive an email reminder when we recruit!
+You will also receive an email including the invitation links to Slack, our primary 
+communication platform.
+Feel free to ask any questions you have in the #labrador channel!
+
+## Why are there so many wikis...?
 
 You might have seen another [ScottyLabs Wiki](https://github.com/ScottyLabs/wiki/wiki) already
 and wonder which one you should read and why in the world are there so many wikis (wait until you see more...) 
