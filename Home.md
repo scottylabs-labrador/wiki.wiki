@@ -18,7 +18,9 @@ Hana, our Director of Labrador (2026-2027) will find this line one day and write
 This is the central hub of public documentation for Labrador.
 A current/prospective member should be able to find any information they need here!
 
-We recommend you to check out the [FAQ](https://github.com/scottylabs-labrador/wiki/wiki/FAQ) page next!
+If there is something specific you are looking for, you can use the sidebar to search for relevant page.
+Otherwise, we recommend checking out the [FAQ](https://github.com/scottylabs-labrador/wiki/wiki/FAQ) 
+page for more introductory information!
 
 
 
