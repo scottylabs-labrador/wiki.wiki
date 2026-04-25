@@ -15,4 +15,4 @@ Here is a list of permissions you will receive as a **Labrador project team memb
 
 Here is a list of permissions you will receive as a **Labrador project team lead**:
 
-- Access to project's environment variables in [ScottyLabs Labrador secrets storage](https://github.com/scottylabs-labrador/wiki/wiki/Secret-Storage)
+- Access to all project environment variables in [ScottyLabs Labrador secrets storage](https://github.com/scottylabs-labrador/wiki/wiki/Secret-Storage)
