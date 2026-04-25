@@ -19,6 +19,11 @@ It is another committee in ScottyLabs that maintains and contributes to existing
 
 Which one to join really depends on your interests and you should come to our recruitment events to learn more about each committee!
 
+## Okie, who can I talk to?
+
+You can checkout the [ScottyLabs teams page](https://www.scottylabs.org/team) to see the list of people on ScottyLabs leadership
+this year and in past years!
+
 ## Why is this Wiki on GitHub?
 
 Maybe it shouldn't... You should let us know!
