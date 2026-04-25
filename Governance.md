@@ -11,10 +11,10 @@ Here is a list of permissions you will receive as a contributor of a Labrador pr
 
 - Member of the corresponding Slack channel
 
-- Access to project's local environment variables in [ScottyLabs Labrador secrets storage](https://bao.scottylabs.org/)
+- Access to project's local environment variables in [ScottyLabs Labrador secrets storage](https://github.com/scottylabs-labrador/wiki/wiki/Secret-Storage)
 
 Here is a list of permissions you will receive as a maintainer of a Labrador project team:
 
 - Member of the corresponding [Railway](https://railway.com/) project
 
-- Access to project's environment variables in [ScottyLabs Labrador secrets storage](https://bao.scottylabs.org/)
+- Access to project's environment variables in [ScottyLabs Labrador secrets storage](https://github.com/scottylabs-labrador/wiki/wiki/Secret-Storage)
