@@ -15,6 +15,4 @@ Here is a list of permissions you will receive as a **Labrador project team memb
 
 Here is a list of permissions you will receive as a **Labrador project team lead**:
 
-- Member of the corresponding [Railway](https://railway.com/) project
-
 - Access to project's environment variables in [ScottyLabs Labrador secrets storage](https://github.com/scottylabs-labrador/wiki/wiki/Secret-Storage)
