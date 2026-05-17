@@ -1,1 +1,1 @@
-See [Governance Wiki](https://github.com/scottylabs-labrador/governance/wiki).
+See [Goldador](https://scottylabs-labrador.github.io/goldador/) to obtain permission!
