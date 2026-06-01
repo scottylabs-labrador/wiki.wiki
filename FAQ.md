@@ -1,6 +1,11 @@
 ## I am interested! How do I join?
 
-Labrador recruits at the start of every Fall and Spring semester, but you can join ScottyLabs on [TartanConnect](https://tartanconnect.cmu.edu/scottylabs/club_signup) **now**! It adds you to our mailing list, 
+Labrador recruits at the start of every Fall and Spring semester. 
+Check our [calendar](https://calendar.google.com/calendar/u/0/embed?src=admin@scottylabs.org) for exact location and time details
+of in-person events and work sessions during the CMU school year. 
+
+However, you can join ScottyLabs on [TartanConnect](https://tartanconnect.cmu.edu/scottylabs/club_signup) **now**! 
+It adds you to our mailing list, 
 so you will receive an email reminder when we recruit!
 You will also receive an email including the invitation links to Slack, our primary 
 communication platform.
