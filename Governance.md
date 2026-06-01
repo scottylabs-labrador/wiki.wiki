@@ -1,1 +1,1 @@
-See https://goldador.scottylabs.org.
+See https://goldador.scottylabs.org for obtaining permissions.
