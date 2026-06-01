@@ -1,1 +1,1 @@
-See goldador.scottylabs.org.
+See https://goldador.scottylabs.org.
