@@ -1,5 +1,5 @@
 Here is a comprehensive list of available resources for ScottyLabs members. 
-See https://github.com/scottylabs-labrador/wiki/wiki/Governance on how to get access to these resources.
+See [Governance](https://github.com/scottylabs-labrador/wiki/wiki/Governance) on how to get access to these resources.
 
 ## Google Drive
 
