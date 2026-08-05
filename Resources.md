@@ -8,7 +8,7 @@ See [Google Drive README](https://docs.google.com/document/d/1nB3qKzbOm2zlJboR3w
 
 ## GitHub
 
-[ScottyLabs Github Organization](https://github.com/ScottyLabs) are used for storing and sharing code, documentation, and other resources.
+[ScottyLabs Labrador Github Organization](https://github.com/scottylabs-labrador) are used for storing and sharing code, documentation, and other resources.
 
 Each project has its own repository and might have a wiki page that serves as the project's documentation.
 
@@ -33,13 +33,3 @@ Every internal Slack app must satisfy the following requirements:
 - Has a long description including the DRI (directly responsible individual) and relevant information on how it was set up.
 
 - Shared with the ScottyLabs Admin member.
-
-## Discord
-
-We also have a Discord server for Discord lovers, mainly limited to discussion in the tech committee.
-
-[Internal documentation link](https://www.notion.so/wiki-scottylabs/Discord-2e296192554c8055b555fb5392bd5a39).
-
-## Tech Stack Wiki
-
-https://github.com/ScottyLabs/ScottyStack/wiki
