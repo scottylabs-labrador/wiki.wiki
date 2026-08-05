@@ -1,6 +1,7 @@
 ## Why Move to Tech
 
-Labrador provides deployment and outreach support, and you are welcome to stay in Labrador for as long as you would like. However, if a project no longer has active maintainers, it will be deprecated. On the other hand, after a project moves to Tech, future Tech members can continue supporting and developing the project after its original contributors leave.
+Labrador provides deployment and outreach support, and you are welcome to stay in Labrador for as long as you would like. However, if a project no longer has active maintainers, it will be deprecated. By moving to Tech, your project can continue to be supported and developed 
+by future Tech members after its original contributors leave.
 
 ## How to Move to Tech
 
