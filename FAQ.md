@@ -31,7 +31,7 @@ this year and in past years!
 
 ## Why is this Wiki on GitHub?
 
-These markdown files are used by wiki.scottylabs.org.
+These markdown files are used by https://wiki.scottylabs.org.
 
 ## Why are there so many wikis...?
 
