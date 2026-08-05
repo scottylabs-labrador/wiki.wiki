@@ -1,17 +1,23 @@
 Here is a comprehensive list of available resources for ScottyLabs members. 
 See [Governance](https://github.com/scottylabs-labrador/wiki/wiki/Governance) on how to get access to these resources.
 
+## GitHub
+
+[ScottyLabs Labrador Github Organization](https://github.com/scottylabs-labrador) are used for storing and sharing code, documentation, and other resources.
+
+Each project has its own repository and might have a wiki page that serves as the project's documentation.
+
 ## Google Drive
 
 ScottyLabs's [Google Drive](https://drive.google.com/drive/folders/0AGTPPYnbmAAzUk9PVA) is used for storing and sharing files like meeting notes, project documents, events planning, etc.
 
 See [Google Drive README](https://docs.google.com/document/d/1nB3qKzbOm2zlJboR3wlBX1m1CM2jsGnxZVe0KmKnBpA/edit?tab=t.0#heading=h.xrnok7ys3q25) for more information, including permissions.
 
-## GitHub
+## Google Group
 
-[ScottyLabs Labrador Github Organization](https://github.com/scottylabs-labrador) are used for storing and sharing code, documentation, and other resources.
+[ScottyLabs Labrador Google Group](https://groups.google.com/a/andrew.cmu.edu/g/sl-labrador). 
+For viewing and sending announcement emails to the entire Labrador committee.  
 
-Each project has its own repository and might have a wiki page that serves as the project's documentation.
 
 ## Notion
 
