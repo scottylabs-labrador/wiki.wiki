@@ -16,10 +16,10 @@ first time.
 > Sam walks through the whole thing live and gets everyone onboarded. Come to
 > that session and you will leave set up.
 >
-> **If you can, do steps 1–5 beforehand** — about 30 minutes, and it means we
-> spend the hour on the interesting parts instead of watching installers. But
+> **If you can, do steps 1–5 beforehand** — it'll take about 30 minutes, and it means we
+> spend the hour on the interesting parts instead of clicking buttons and watching installations. But
 > **if you haven't touched any of it, come anyway.** We'll do it live. Showing up
-> unprepared is fine; not showing up is the only real problem.
+> unprepared is fine; not showing up and not doing anything is the only real problem.
 >
 > Just bring a laptop.
 >
@@ -240,12 +240,12 @@ As a **member**, you get:
 - The [Google Group](https://groups.google.com/a/andrew.cmu.edu/g/sl-labrador)
 
 > **You only need the member part right now.** Goldador also handles project
-> team access — repos, secrets, team Slack channels — but that comes later, once
+> team access (repos, secrets, team Slack channels) but that comes later, once
 > teams are sorted. Ignore anything about teams for now.
 
 ### Steps
 
-1. **Fork** the repo —
+1. **Fork** the repo: 
    [one-click fork link](https://github.com/scottylabs-labrador/goldador/fork).
 
 2. **Clone your fork** (replace `<your-username>`):
@@ -387,8 +387,10 @@ Get a free API key from **[Google AI Studio](https://aistudio.google.com/apikey)
 Alternatives: [Groq](https://console.groq.com/) (very fast, OpenAI-compatible) or
 [OpenRouter](https://openrouter.ai/).
 
-> ### Never commit an API key
+> ### NEVER commit an API key
 >
+> Committing an API key is the equivalent of putting your Google drive password on your LinkedIn 💀
+> 
 > Put it in a file called `.env`, and add `.env` to a file called `.gitignore`
 > **before** you commit anything. Ask your agent to set both up, then check the
 > result yourself.
@@ -625,5 +627,4 @@ Between those, read
 and skim the [ScottyStack wiki](https://github.com/scottylabs-labrador/ScottyStack/wiki).
 Come to work sessions — that's where projects actually get built.
 
-> **Found something wrong on this page?** Fix it, or say so in `#labrador`.
-> That's what a wiki is for.
+> **Found something wrong on this page?** Let us know in the `#labrador` Slack channel.
