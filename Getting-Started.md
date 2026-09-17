@@ -627,4 +627,4 @@ Between those, read
 and skim the [ScottyStack wiki](https://github.com/scottylabs-labrador/ScottyStack/wiki).
 Come to work sessions — that's where projects actually get built.
 
-> **Found something wrong on this page?** Let us know in the `#labrador` Slack channel.
+> **Found something wrong on this page?** Let us know in the `#labrador` Slack channel, or DM `Haresh Muralidharan` or `Sam Mathew`
