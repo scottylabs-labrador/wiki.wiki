@@ -48,7 +48,7 @@ first time.
 ## The order, and why it matters
 
 ```text
-NICE TO HAVE BEFORE SATURDAY (~30 min)
+NICE TO HAVE BEFORE SATURDAY  (~30 min)
  1-3   Accounts — Slack, GitHub, Student Pack
  4-5   Your machine — Git, an editor
 
@@ -425,11 +425,15 @@ that actually grants your access. Everything else is practice; this one is real.
 
 ## 11. Submit the Google Form
 
-The link is in the announcement email. You'll need:
+**[Submit here →](https://forms.gle/LjWQmH3ZwRQYdhuG8)**
+
+You'll need:
 
 - Your **merged** Goldador PR link
 - Your todo app repo link (public)
-- Your screenshot
+- Your screenshot of it running
+
+That's Bootcamp 0 done.
 
 ---
 
@@ -514,6 +518,7 @@ Bring your laptop and the exact error.
 
 | Resource | Link |
 |---|---|
+| **Bootcamp 0 submission form** | [forms.gle/LjWQmH3ZwRQYdhuG8](https://forms.gle/LjWQmH3ZwRQYdhuG8) |
 | Labrador Wiki | [github.com/scottylabs-labrador/wiki/wiki](https://github.com/scottylabs-labrador/wiki/wiki) · [wiki.scottylabs.org](https://wiki.scottylabs.org) |
 | FAQ | [FAQ](https://github.com/scottylabs-labrador/wiki/wiki/FAQ) |
 | Calendar — events, work sessions, office hours | [Google Calendar](https://calendar.google.com/calendar/u/0/embed?src=admin@scottylabs.org) |
