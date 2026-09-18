@@ -1,5 +1,12 @@
 This page formalizes how teams request Go-To-Market (GTM) support when a project is ready, or close to ready, to launch.
 
+## Goal
+
+Every team in Labrador and Tech should know this form exists and that GTM help is available whenever they want or need it — there's no gatekeeping on who can submit. Teams still get guidance from their committee director along the way:
+
+- **Hana**, Director of Labrador, for Labrador teams
+- **Anish**, Director of Tech, for Tech teams
+
 ## 1. Submit the intake form
 
 Teams request GTM support by submitting a Google Form ([link TBD](#)). The form collects:
@@ -34,3 +41,7 @@ Benchmarks are drawn from these categories (more may be added as the process mat
 - Functionality
 - Feature completeness
 - Technical stability
+
+## Proactive referrals
+
+Directors should also keep an eye out for teams they believe are ready to launch, even before the team thinks to submit the form themselves. Flagging a ready team early lets Jonathan send them the form directly, which streamlines a lot of the coordination — setting up the first meeting, getting up to speed on the product, and so on.
