@@ -324,7 +324,7 @@ Read it before your first project PR. The short version:
 |---|---|---|
 | **[GitHub Student Pack](https://education.github.com/pack)** | Copilot Student — unlimited completions + 300 premium requests/mo | Anyone with a verified school email |
 | **[Kiro Students](https://kiro.dev/students)** (AWS) | 1,000 credits/mo for 12 months — IDE, CLI, and Web | CMU is on the eligible list |
-| **Google AI Pro** | 12 months free — Antigravity, Jules, Gemini, NotebookLM, 2TB | **US only**, redeem by 31 Dec 2026 |
+| **[Google AI Pro](https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai/)** | 12 months free — Antigravity, Jules, Gemini, NotebookLM, 2TB | **US only**, redeem by 31 Dec 2026 |
 | **[Codex credits](https://chatgpt.com/codex/students)** | $100 toward Codex, works on the free ChatGPT plan | **US/Canada only** |
 | **[ChatGPT Plus](https://chatgpt.com/students/2026)** | 4 free months | **US only**, by 31 Oct 2026 — auto-renews, set a cancel reminder |
 
