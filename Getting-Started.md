@@ -102,7 +102,7 @@ in step 6.
    also adds you to the mailing list.
 2. You'll get an email with an invite link to
    [ScottyLabs Slack](https://scottylabs.slack.com). Accept it.
-3. Join **`#labrador`**. Ask questions there — that is exactly what it's for,
+3. Join **`#labrador`**. Ask any and all questions here! Questions are exactly what the channel is for,
    and nobody will think less of you for it.
 
 > Slack is our primary platform. There's a Discord too, but that's mostly the
