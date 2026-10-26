@@ -8,10 +8,7 @@ Please visit our [official landing page](https://www.scottylabs.org/) to learn m
 
 ## What is ScottyLabs Labrador? 
 
-Labrador is one of the seven committees in ScottyLabs. 
-It is the best place to build new projects! 
-
-Hana, our Director of Labrador (2026-2027) will find this line one day and write a better description than me...
+Labrador is the 0->1 committee of ScottyLabs, helping CMU students turn new ideas into working software. Now in its fourth iteration, Labrador supports over 20 projects and 100 developers every year!
 
 ## What is ScottyLabs Labrador Wiki?
 
