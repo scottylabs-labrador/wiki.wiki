@@ -2,8 +2,8 @@
 <h2>Who it's for</h2>
 <p>Every team in Labrador and Tech can request GTM help whenever they want or need it. There's no gatekeeping on who can submit. Teams still get guidance from their committee director along the way:</p>
 <ul>
-<li><strong>Hana</strong>, Director of Labrador, for Labrador teams</li>
-<li><strong>Anish</strong>, Director of Tech, for Tech teams</li>
+<li><strong>Hana Benko</strong>, Director of Labrador, for Labrador teams</li>
+<li><strong>Anish Pallati</strong>, Director of Tech, for Tech teams</li>
 </ul>
 <h2>1. Submit the intake form</h2>
 <p>When a project is ready, or close to ready, to launch, submit the <strong><a href="https://forms.gle/kUXg1EfEUvMsfaXv5">GTM Intake Form</a></strong>. It collects:</p>
@@ -16,7 +16,7 @@
 <p>Submissions are reviewed on a rolling basis by:</p>
 <ul>
 <li><strong>Ryan Kim</strong>, Head of Product Strategy</li>
-<li><strong>Jonathan</strong>, Head of GTM</li>
+<li><strong>Jonathan Gong</strong>, Head of GTM</li>
 </ul>
 <p>with guidance from Hana and Anish.</p>
 <p>The review is a readiness check: is the product in a state worth launching? Projects are assessed on:</p>
